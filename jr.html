@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<!-- saved from url=(0024)https://jr.cattymod.app/ -->
+<html lang="en" style="--top-offset: 56px; --bms-icon-color: #fff; --bms-image-filter: brightness(0) invert(1); --bms-active-bg: rgba(255,255,255,.13); --bms-hover-bg: rgba(255,255,255,.10);"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CattyMod Jr</title>
+    <link rel="icon" type="image/x-icon" href="https://cattymod.app/favicon.ico">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .jr-embed {
+            width: 100%;
+            height: calc(100dvh - var(--top-offset, 0px));
+            position: relative;
+            background: #F4F4F4;
+        }
+
+        .jr-embed iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+    </style>
+<style id="block-mode-switcher-style">
+.cattymod-navbar-wrapper nav {
+  position: relative;
+}
+
+#block-mode-switcher {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+#block-mode-switcher button {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--bms-icon-color, #fff);
+  cursor: pointer;
+  opacity: .48;
+  transition: background .15s, opacity .15s;
+}
+
+#block-mode-switcher button.active {
+  opacity: 1;
+  background: var(--bms-active-bg, rgba(255,255,255,.13));
+}
+
+#block-mode-switcher button:hover {
+  opacity: 1;
+  background: var(--bms-hover-bg, rgba(255,255,255,.10));
+}
+
+#block-mode-switcher svg {
+  width: 24px;
+  height: 24px;
+}
+
+#block-mode-switcher img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  filter: var(--bms-image-filter, brightness(0) invert(1));
+}
+
+@media (max-width: 500px) {
+  #block-mode-switcher {
+    gap: 2px;
+  }
+
+  #block-mode-switcher button {
+    width: 30px;
+    height: 30px;
+  }
+
+  #block-mode-switcher svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  #block-mode-switcher img {
+    width: 16px;
+    height: 16px;
+  }
+}
+</style><script src="./jr_files/navbar.js.download" async=""></script><style>
+        /* CSS Reset variables scoped specifically for the navbar container */
+        .cattymod-navbar-wrapper,
+        .cattymod-navbar-wrapper *,
+        .cattymod-navbar-wrapper :before,
+        .cattymod-navbar-wrapper :after {
+            box-sizing: border-box;
+            border-width: 0;
+            border-style: solid;
+            border-color: #e5e7eb;
+            --tw-border-spacing-x: 0;
+            --tw-border-spacing-y: 0;
+            --tw-translate-x: 0;
+            --tw-translate-y: 0;
+            --tw-rotate: 0;
+            --tw-skew-x: 0;
+            --tw-skew-y: 0;
+            --tw-scale-x: 1;
+            --tw-scale-y: 1;
+        }
+
+        /* Navbar-specific styling and theme variables */
+        .cattymod-navbar-wrapper {
+            --background: 200 20% 12%;
+            --foreground: 0 0% 100%;
+            --card: 200 15% 16%;
+            --primary: 197 100% 40%;
+            --secondary: 270 38% 49%;
+            --muted: 200 15% 20%;
+            --accent: 192 100% 66%;
+            --border: 200 15% 22%;
+            --radius: .5rem;
+
+            background-color: hsl(var(--background));
+            color: hsl(var(--foreground));
+            font-family: ui-sans-serif, system-ui, sans-serif,
+                "Apple Color Emoji", "Segoe UI Emoji", Segoe UI Symbol,
+                "Noto Color Emoji";
+            line-height: 1.5;
+            width: 100%;
+        }
+
+        .cattymod-navbar-wrapper a {
+            color: inherit;
+            text-decoration: inherit;
+        }
+
+        .cattymod-navbar-wrapper .flex {
+            display: flex;
+        }
+
+        .cattymod-navbar-wrapper .items-center {
+            align-items: center;
+        }
+
+        .cattymod-navbar-wrapper .gap-2 {
+            gap: .5rem;
+        }
+
+        .cattymod-navbar-wrapper .gap-4 {
+            gap: 1rem;
+        }
+
+        .cattymod-navbar-wrapper .px-4 {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        .cattymod-navbar-wrapper .py-2 {
+            padding-top: .5rem;
+            padding-bottom: .5rem;
+        }
+
+        .cattymod-navbar-wrapper .h-10 {
+            height: 2.5rem;
+        }
+
+        .cattymod-navbar-wrapper .w-10 {
+            width: 2.5rem;
+        }
+
+        .cattymod-navbar-wrapper .h-4 {
+            height: 1rem;
+        }
+
+        .cattymod-navbar-wrapper .w-4 {
+            width: 1rem;
+        }
+
+        .cattymod-navbar-wrapper .rounded {
+            border-radius: .25rem;
+        }
+
+        .cattymod-navbar-wrapper .rounded-md {
+            border-radius: calc(var(--radius) - 2px);
+        }
+
+        .cattymod-navbar-wrapper .px-3 {
+            padding-left: .75rem;
+            padding-right: .75rem;
+        }
+
+        .cattymod-navbar-wrapper .py-1\.5 {
+            padding-top: .375rem;
+            padding-bottom: .375rem;
+        }
+
+        .cattymod-navbar-wrapper .text-sm {
+            font-size: .875rem;
+            line-height: 1.25rem;
+        }
+
+        .cattymod-navbar-wrapper .font-semibold {
+            font-weight: 600;
+        }
+
+        .cattymod-navbar-wrapper .text-white {
+            color: #fff;
+        }
+
+        .cattymod-navbar-wrapper .transition-colors {
+            transition-property: color, background-color, border-color;
+            transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+            transition-duration: 150ms;
+        }
+
+        .cattymod-navbar-wrapper .hover\:bg-white\/10:hover {
+            background-color: rgb(255 255 255 / 0.1);
+        }
+
+        .cattymod-navbar-wrapper .ml-auto {
+            margin-left: auto;
+        }
+
+        /*
+         * Mobile navbar mechanism
+         *
+         * At widths of 500px or less:
+         * - Hide the text labels for navbar buttons
+         * - Keep the CattyMod logo visible
+         * - Increase Lucide icons to 24x24
+         * - Do not affect cattymod.svg
+         */
+        @media (max-width: 500px) {
+            .cattymod-navbar-wrapper nav > a:not(:first-child) span,
+            .cattymod-navbar-wrapper nav > div span {
+                display: none;
+            }
+
+            .cattymod-navbar-wrapper nav a svg.lucide {
+                width: 24px !important;
+                height: 24px !important;
+            }
+        }
+
+        /* External-site warning */
+        .cattymod-external-notice {
+            width: 100%;
+            padding: 10px 16px;
+            box-sizing: border-box;
+            background: #fff3cd;
+            color: #664d03;
+            border-bottom: 1px solid #ffecb5;
+            font-family: ui-sans-serif, system-ui, sans-serif;
+            font-size: 14px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        .cattymod-external-notice a {
+            color: inherit;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+    </style><script src="./jr_files/lucide@latest"></script></head>
+<body><div class="cattymod-navbar-wrapper">
+        <nav class="flex gap-4 px-4 py-2">
+
+            <a href="https://cattymod.app/" class="flex items-center gap-2">
+                <img src="./jr_files/cattymod.svg" alt="CattyMod icon" class="h-10 w-10 rounded">
+            </a>
+
+            <a href="https://studio.cattymod.app/editor" class="flex items-center gap-2 rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus-circle" aria-hidden="true" class="lucide lucide-plus-circle w-4 h-4 text-white"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+                <span>Create</span>
+            </a>
+
+            <a href="https://cattymod.app/explore/" class="flex items-center gap-2 rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="compass" aria-hidden="true" class="lucide lucide-compass w-4 h-4 text-white"><circle cx="12" cy="12" r="10"></circle><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"></path></svg>
+                <span>Explore</span>
+            </a>
+
+            <!-- Right-aligned options -->
+            <div class="ml-auto flex gap-4">
+
+                <a href="https://cattymod.app/commits" onclick="window.open(this.href, 'commitsWindow', 'width=1000,height=700,resizable=yes,scrollbars=yes'); return false;" class="flex items-center gap-2 rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="circle-fading-arrow-up" aria-hidden="true" class="lucide lucide-circle-fading-arrow-up w-4 h-4 text-white"><path d="M12 2a10 10 0 0 1 7.38 16.75"></path><path d="m16 12-4-4-4 4"></path><path d="M12 16V8"></path><path d="M2.5 8.875a10 10 0 0 0-.5 3"></path><path d="M2.83 16a10 10 0 0 0 2.43 3.4"></path><path d="M4.636 5.235a10 10 0 0 1 .891-.857"></path><path d="M8.644 21.42a10 10 0 0 0 7.631-.38"></path></svg>
+                    <span>Commits</span>
+                </a>
+
+                <a href="https://studio.cattymod.app/settings?from=https%3A%2F%2Fjr.cattymod.app%2F" class="flex items-center gap-2 rounded-md px-3 py-1.5 text-sm font-semibold text-white transition-colors hover:bg-white/10">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="settings" aria-hidden="true" class="lucide lucide-settings w-4 h-4 text-white"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                    <span>Settings</span>
+                </a>
+
+            </div>
+        <div id="block-mode-switcher" role="group" aria-label="Block Mode Switcher">
+      <button data-mode="stacked" type="button" title="Stacked Blocks" aria-label="Stacked Blocks" aria-pressed="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-5.586a1 1 0 0 0-.707.293l-1.414 1.414a1 1 0 0 1-.707.293H8.414a1 1 0 0 1-.707-.293l-1.414-1.414A1 1 0 0 0 5.586 20H5a2 2 0 0 1-2-2V5.286c0-.394.11-.785.36-1.09a6 6 0 0 1 9.168-.133C12.996 4.6 13.637 5 14.35 5z"></path>
+          <path d="M21 12h-7.586a1 1 0 0 0-.707.293l-1.414 1.414a1 1 0 0 1-.707.293H8.414a1 1 0 0 1-.707-.293l-1.414-1.414A1 1 0 0 0 5.586 12H3"></path>
+        </svg>
+      </button>
+
+      <button data-mode="jr" type="button" title="Jr Blocks" aria-label="Jr Blocks" aria-pressed="true" class="active">
+        <img src="./jr_files/gohome.png" alt="">
+      </button>
+
+      <button data-mode="code" type="button" title="Code" aria-label="Code" aria-pressed="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-xml preview-icon">
+          <path d="m18 16 4-4-4-4"></path>
+          <path d="m6 8-4 4 4 4"></path>
+          <path d="m14.5 4-5 16"></path>
+        </svg>
+      </button>
+    </div></nav>
+    </div>
+
+    <div class="jr-embed">
+        <iframe src="./jr_files/home.html" allow="camera; microphone; geolocation; display-capture; clipboard-write" data-ruffle-polyfilled="">
+        </iframe>
+    </div>
+
+    <script>
+window.cattymod = window.cattymod || {};
+window.cattymod.navSelect = "jr";
+</script>
+
+    
+    <script>
+        let navbarScript = null;
+        let navbarLoaded = false;
+
+        function shouldHideNavbar() {
+            const isPortrait = window.innerHeight >= window.innerWidth;
+
+            if (isPortrait) {
+                return window.innerWidth <= 500;
+            } else {
+                return window.innerHeight <= 500;
+            }
+        }
+
+        function updateJrHeight() {
+            const navbar = document.querySelector('.cattymod-navbar-wrapper');
+            const notice = document.querySelector('.cattymod-external-notice');
+
+            let offset = 0;
+
+            if (navbar) {
+                offset += navbar.getBoundingClientRect().height;
+            }
+
+            if (notice) {
+                offset += notice.getBoundingClientRect().height;
+            }
+
+            document.documentElement.style.setProperty(
+                '--top-offset',
+                offset + 'px'
+            );
+        }
+
+        function updateNavbar() {
+            const hide = shouldHideNavbar();
+
+            if (hide) {
+                // Remove the navbar if the screen is too small.
+                if (navbarScript) {
+                    navbarScript.remove();
+                    navbarScript = null;
+                }
+
+                navbarLoaded = false;
+
+                // Hide any existing navbar elements.
+                document.querySelectorAll(
+                    '.cattymod-navbar-wrapper, .cattymod-external-notice'
+                ).forEach(element => {
+                    element.style.display = 'none';
+                });
+
+            } else {
+                // Load the navbar only when needed.
+                if (!navbarLoaded) {
+                    navbarScript = document.createElement('script');
+                    navbarScript.src = 'https://cattymod.app/assets/button-nav.js';
+                    navbarScript.defer = true;
+                    document.body.appendChild(navbarScript);
+
+                    navbarLoaded = true;
+                }
+
+                document.querySelectorAll(
+                    '.cattymod-navbar-wrapper, .cattymod-external-notice'
+                ).forEach(element => {
+                    element.style.display = '';
+                });
+            }
+
+            updateJrHeight();
+        }
+
+        window.addEventListener('load', () => {
+            updateNavbar();
+
+            const observer = new MutationObserver(() => {
+                updateJrHeight();
+            });
+
+            observer.observe(document.body, {
+                childList: true,
+                subtree: true,
+                attributes: true,
+                attributeFilter: ['class', 'style']
+            });
+
+            window.addEventListener('resize', updateNavbar);
+            window.addEventListener('orientationchange', updateNavbar);
+        });
+    </script>
+
+<script type="module" src="./jr_files/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;049cc4d8db0e46a88006fae14d88c822&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div id="x9kq7-widget" style="display: none;"><template shadowrootmode="open"><style>
+  :host {
+    all: initial;
+  }
+
+  .yte-widget {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    width: min(430px, calc(100vw - 32px));
+    height: 290px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(114, 224, 192, 0.24), rgba(114, 224, 192, 0) 55%),
+      radial-gradient(100% 120% at 0% 100%, rgba(85, 140, 255, 0.18), rgba(85, 140, 255, 0) 52%),
+      #101416;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.42);
+    color: #eff7f4;
+    overflow: hidden;
+    z-index: 2147483647;
+    font-family: "Segoe UI", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    transform: translateY(0);
+    opacity: 1;
+    transition: opacity 220ms ease, transform 220ms ease, box-shadow 220ms ease;
+  }
+
+  .yte-widget__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 16px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .yte-widget__title-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .yte-widget__label {
+    margin: 0;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(239, 247, 244, 0.62);
+  }
+
+  .yte-widget__title {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #f5fffb;
+  }
+
+  .yte-widget__actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .yte-widget__close-btn {
+    width: 24px;
+    height: 24px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.07);
+    color: #dff9ef;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 160ms ease, border-color 160ms ease;
+  }
+
+  .yte-widget__close-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+
+  .yte-widget__body {
+    flex: 1;
+    padding: 12px 16px;
+    overflow: hidden;
+  }
+
+  .yte-widget__view {
+    display: none;
+  }
+
+  .yte-widget__view[data-visible="true"] {
+    display: block;
+  }
+
+  .yte-widget__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .yte-widget__list--results {
+    gap: 12px;
+  }
+
+  .yte-widget__option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #ecf5f2;
+    cursor: pointer;
+    padding: 8px 9px;
+    border-radius: 10px;
+    transition: background-color 180ms ease, transform 180ms ease;
+  }
+
+  .yte-widget__option:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateX(2px);
+  }
+
+  .yte-widget__checkbox {
+    margin-top: 1px;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.44);
+    background: rgba(0, 0, 0, 0.16);
+    position: relative;
+    cursor: pointer;
+    transition: border-color 160ms ease, background-color 160ms ease, box-shadow 180ms ease, transform 150ms ease;
+  }
+
+  .yte-widget__checkbox::after {
+    content: '';
+    position: absolute;
+    width: 5px;
+    height: 9px;
+    left: 6px;
+    top: 2px;
+    border-right: 2px solid #0f1614;
+    border-bottom: 2px solid #0f1614;
+    transform: rotate(45deg) scale(0.3);
+    opacity: 0;
+    transition: transform 150ms ease, opacity 150ms ease;
+  }
+
+  .yte-widget__checkbox:hover {
+    border-color: rgba(125, 235, 200, 0.9);
+    box-shadow: 0 0 0 3px rgba(47, 195, 161, 0.14);
+  }
+
+  .yte-widget__checkbox:active {
+    transform: scale(0.96);
+  }
+
+  .yte-widget__checkbox:checked {
+    border-color: rgba(125, 235, 200, 0.95);
+    background: linear-gradient(180deg, #85efcb, #3cc9a8);
+    box-shadow: 0 0 0 3px rgba(47, 195, 161, 0.2);
+  }
+
+  .yte-widget__checkbox:checked::after {
+    transform: rotate(45deg) scale(1);
+    opacity: 1;
+  }
+
+  .yte-widget__checkbox:focus-visible {
+    outline: 2px solid rgba(141, 236, 207, 0.95);
+    outline-offset: 2px;
+  }
+
+  .yte-widget__footer {
+    height: 52px;
+    padding: 0 16px 14px;
+    display: flex;
+    align-items: flex-end;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .yte-widget__vote-btn {
+    width: 100%;
+    height: 36px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: linear-gradient(180deg, #f8fffc, #d8eee6);
+    color: #0e1614;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 170ms ease, box-shadow 170ms ease, filter 170ms ease;
+  }
+
+  .yte-widget__vote-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(20, 30, 26, 0.25);
+    filter: brightness(1.01);
+  }
+
+  .yte-widget__vote-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(20, 30, 26, 0.22);
+  }
+
+  .yte-widget__vote-btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+
+  .yte-widget__result {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+  }
+
+  .yte-widget__result-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .yte-widget__feature-name {
+    color: #f0faf6;
+    font-size: 13px;
+    line-height: 1.25;
+  }
+
+  .yte-widget__votes {
+    color: rgba(235, 245, 242, 0.82);
+    white-space: nowrap;
+    font-size: 12px;
+  }
+
+  .yte-widget__bar {
+    height: 8px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.16);
+    overflow: hidden;
+  }
+
+  .yte-widget__bar-fill {
+    height: 100%;
+    width: var(--progress);
+    background: linear-gradient(90deg, #2fc3a1, #7debc8);
+    transition: width 380ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  @media (max-width: 640px) {
+    .yte-widget {
+      width: calc(100vw - 32px);
+      height: 300px;
+      border-radius: 14px;
+    }
+
+    .yte-widget__title {
+      font-size: 18px;
+    }
+  }
+</style><div style="display: none;">
+    <section class="yte-widget" style="display: none;">
+      <header class="yte-widget__header">
+        <div class="yte-widget__title-wrap">
+          <p class="yte-widget__label">Feature Voting</p>
+          <h3 class="yte-widget__title">Features to vote for</h3>
+        </div>
+        <div class="yte-widget__actions">
+          <button class="yte-widget__close-btn" type="button" aria-label="Close">×</button>
+        </div>
+      </header>
+      <div class="yte-widget__body">
+        <div class="yte-widget__view yte-widget__view--vote" data-visible="true">
+          <ul class="yte-widget__list">
+            
+  <li>
+    <label class="yte-widget__option">
+      <input class="yte-widget__checkbox" type="checkbox" data-feature-id="hide_selected">
+      <span>Hide selected elements (Shorts, comments and/or recommendations)</span>
+    </label>
+  </li>
+
+  <li>
+    <label class="yte-widget__option">
+      <input class="yte-widget__checkbox" type="checkbox" data-feature-id="custom_filters">
+      <span>Custom video filters</span>
+    </label>
+  </li>
+
+  <li>
+    <label class="yte-widget__option">
+      <input class="yte-widget__checkbox" type="checkbox" data-feature-id="return_dislike">
+      <span>Return Dislike counter</span>
+    </label>
+  </li>
+
+          </ul>
+        </div>
+        <div class="yte-widget__view yte-widget__view--results" data-visible="false">
+          <ul class="yte-widget__list yte-widget__list--results">
+            
+      <li class="yte-widget__result" data-feature-id="hide_selected">
+        <div class="yte-widget__result-head">
+          <span class="yte-widget__feature-name">Hide selected elements (Shorts, comments and/or recommendations)</span>
+          <span class="yte-widget__votes">68 votes</span>
+        </div>
+        <div class="yte-widget__bar">
+          <div class="yte-widget__bar-fill" style="--progress:30.77%"></div>
+        </div>
+      </li>
+    
+      <li class="yte-widget__result" data-feature-id="custom_filters">
+        <div class="yte-widget__result-head">
+          <span class="yte-widget__feature-name">Custom video filters</span>
+          <span class="yte-widget__votes">87 votes</span>
+        </div>
+        <div class="yte-widget__bar">
+          <div class="yte-widget__bar-fill" style="--progress:39.37%"></div>
+        </div>
+      </li>
+    
+      <li class="yte-widget__result" data-feature-id="return_dislike">
+        <div class="yte-widget__result-head">
+          <span class="yte-widget__feature-name">Return Dislike counter</span>
+          <span class="yte-widget__votes">66 votes</span>
+        </div>
+        <div class="yte-widget__bar">
+          <div class="yte-widget__bar-fill" style="--progress:29.86%"></div>
+        </div>
+      </li>
+    
+          </ul>
+        </div>
+      </div>
+      <footer class="yte-widget__footer yte-widget__footer--vote" data-visible="true" style="display: flex;">
+        <button class="yte-widget__vote-btn" type="button">Submit vote</button>
+      </footer>
+      <footer class="yte-widget__footer yte-widget__footer--results" data-visible="false" style="display: none;">
+      </footer>
+    </section>
+  </div></template></div><script src="./jr_files/button-nav.js.download" defer=""></script></body><div id="volumeup-recommended-volume-host" aria-hidden="true" style="z-index: 2147483647 !important; display: none !important;"><template shadowrootmode="open"><style>
+:host {
+    all: initial;
+    position: fixed !important;
+    top: 0px !important;
+    right: 56px !important;
+    width: 351px !important;
+    height: 168px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-sizing: border-box !important;
+    contain: layout style paint !important;
+    direction: ltr !important;
+    line-height: normal !important;
+    pointer-events: auto !important;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+.volumeup-recommended-widget {
+    position: relative;
+    width: 351px;
+    height: 166px;
+    color: #f7f7f7;
+    font-family: "Plus Jakarta Sans", "Plus_Jakarta_Sans", Lato, Arial, sans-serif;
+    letter-spacing: 0;
+    pointer-events: auto;
+}
+
+.volumeup-recommended-widget__panel {
+    position: absolute;
+    top: 14px;
+    left: 0;
+    display: flex;
+    width: 351px;
+    min-height: 152px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    overflow: hidden;
+    padding: 24px 12px 12px;
+    border: 1px solid #cecfd2;
+    border-radius: 12px;
+    background: #13161b;
+}
+
+.volumeup-recommended-widget__caret {
+    position: absolute;
+    top: 0;
+    left: 225.48px;
+    display: block;
+    width: 43.32px;
+    height: 21.16px;
+    max-width: none;
+    pointer-events: none;
+}
+
+.volumeup-recommended-widget__settings {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.volumeup-recommended-widget__title {
+    margin: 0;
+    color: #ca8504;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    white-space: nowrap;
+    word-break: break-word;
+}
+
+.volumeup-recommended-widget__copy {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+.volumeup-recommended-widget__statistic {
+    width: 100%;
+    margin: 0;
+    color: #94979c;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    word-break: break-word;
+}
+
+.volumeup-recommended-widget__instruction {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+
+.volumeup-recommended-widget__instruction-text {
+    margin: 0;
+    color: #f7f7f7;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    text-align: center;
+    white-space: nowrap;
+    word-break: break-word;
+}
+
+.volumeup-recommended-widget__logo {
+    display: block;
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.volumeup-recommended-widget__logo-image {
+    display: block;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+.volumeup-recommended-widget__opt-out {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px 4px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.volumeup-recommended-widget__opt-out:hover {
+    background: #22262f;
+}
+
+.volumeup-recommended-widget__opt-out--selected {
+    background: #13161b;
+}
+
+.volumeup-recommended-widget__native-checkbox {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.volumeup-recommended-widget__checkbox {
+    display: flex;
+    width: 16px;
+    height: 16px;
+    flex: 0 0 16px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #94979c;
+    border-radius: 4px;
+    background: transparent;
+}
+
+.volumeup-recommended-widget__opt-out:hover .volumeup-recommended-widget__checkbox {
+    border-color: #fac515;
+}
+
+.volumeup-recommended-widget__native-checkbox:checked + .volumeup-recommended-widget__checkbox {
+    border-color: #ca8504;
+}
+
+.volumeup-recommended-widget__checkbox-icon {
+    display: none;
+    width: 16px;
+    height: 16px;
+}
+
+.volumeup-recommended-widget__checkbox-icon svg {
+    display: block;
+    width: 16px;
+    height: 16px;
+}
+
+.volumeup-recommended-widget__checkbox-icon path {
+    fill: #ca8504;
+}
+
+.volumeup-recommended-widget__native-checkbox:checked + .volumeup-recommended-widget__checkbox .volumeup-recommended-widget__checkbox-icon {
+    display: block;
+}
+
+.volumeup-recommended-widget__opt-out:hover .volumeup-recommended-widget__native-checkbox:checked + .volumeup-recommended-widget__checkbox {
+    border-color: #fac515;
+}
+
+.volumeup-recommended-widget__opt-out:hover .volumeup-recommended-widget__native-checkbox:checked + .volumeup-recommended-widget__checkbox .volumeup-recommended-widget__checkbox-icon path {
+    fill: #fac515;
+}
+
+.volumeup-recommended-widget__native-checkbox:focus-visible + .volumeup-recommended-widget__checkbox {
+    outline: 2px solid #f7f7f7;
+    outline-offset: 2px;
+}
+
+.volumeup-recommended-widget__opt-out-text {
+    margin: 0;
+    color: #94979c;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 18px;
+    text-align: center;
+    white-space: nowrap;
+    word-break: break-word;
+}
+
+.volumeup-recommended-widget__opt-out:hover .volumeup-recommended-widget__opt-out-text {
+    color: #cecfd2;
+}
+
+.volumeup-recommended-widget__opt-out--selected .volumeup-recommended-widget__opt-out-text {
+    color: #94979c;
+}
+
+.volumeup-recommended-widget__close {
+    position: absolute;
+    top: 11px;
+    right: 11px;
+    display: flex;
+    width: 24px;
+    height: 24px;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #61656c;
+    cursor: pointer;
+}
+
+.volumeup-recommended-widget__close-icon {
+    display: block;
+    width: 18px;
+    height: 18px;
+    overflow: hidden;
+}
+
+.volumeup-recommended-widget__close-icon svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+}
+
+.volumeup-recommended-widget__close:focus-visible {
+    outline: 2px solid #f7f7f7;
+    outline-offset: 2px;
+}
+</style><div id="volumeup-recommended-volume-root" aria-hidden="true" style="display: none !important;"><section class="volumeup-recommended-widget" aria-label="Recommended volume" aria-hidden="true" style="display: none !important;"><div class="volumeup-recommended-widget__panel"><div class="volumeup-recommended-widget__settings"><p class="volumeup-recommended-widget__title">Suggested Volume: 150%</p><div class="volumeup-recommended-widget__copy"><p class="volumeup-recommended-widget__statistic">43% of users increase the volume on this site.</p><div class="volumeup-recommended-widget__instruction"><p class="volumeup-recommended-widget__instruction-text">Click the extension icon</p><span class="volumeup-recommended-widget__logo"><img class="volumeup-recommended-widget__logo-image" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/icon_128.png" aria-hidden="true"></span><p class="volumeup-recommended-widget__instruction-text">to adjust volume.</p></div></div></div><label class="volumeup-recommended-widget__opt-out"><input class="volumeup-recommended-widget__native-checkbox" type="checkbox" aria-label="Do not show it again"><span class="volumeup-recommended-widget__checkbox"><span class="volumeup-recommended-widget__checkbox-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M5.81353 10.2177L2.96873 7.37294L2 8.33485L5.81353 12.1484L14 3.96191L13.0381 3L5.81353 10.2177Z" fill="#CA8504"></path>
+
+</svg></span></span><span class="volumeup-recommended-widget__opt-out-text">Don’t show it again</span></label><button class="volumeup-recommended-widget__close" type="button" aria-label="Close recommended volume hint"><span class="volumeup-recommended-widget__close-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M21 4.81286L19.1871 3L12 10.1871L4.81286 3L3 4.81286L10.1871 12L3 19.1871L4.81286 21L12 13.8129L19.1871 21L21 19.1871L13.8129 12L21 4.81286Z" fill="#61656C"></path>
+
+</svg></span></button></div><img class="volumeup-recommended-widget__caret" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/recommended-widget-caret.svg" aria-hidden="true"></section><section class="volumeup-recommended-widget" aria-label="Recommended volume" aria-hidden="true" style="display: none !important;"><div class="volumeup-recommended-widget__panel"><div class="volumeup-recommended-widget__settings"><p class="volumeup-recommended-widget__title">Suggested Volume: 200 %</p><div class="volumeup-recommended-widget__copy"><p class="volumeup-recommended-widget__statistic">17% of users increase the volume on this site.</p><div class="volumeup-recommended-widget__instruction"><p class="volumeup-recommended-widget__instruction-text">Click the extension icon</p><span class="volumeup-recommended-widget__logo"><img class="volumeup-recommended-widget__logo-image" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/icon_128.png" aria-hidden="true"></span><p class="volumeup-recommended-widget__instruction-text">to adjust volume.</p></div></div></div><label class="volumeup-recommended-widget__opt-out"><input class="volumeup-recommended-widget__native-checkbox" type="checkbox" aria-label="Do not show it again"><span class="volumeup-recommended-widget__checkbox"><span class="volumeup-recommended-widget__checkbox-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M5.81353 10.2177L2.96873 7.37294L2 8.33485L5.81353 12.1484L14 3.96191L13.0381 3L5.81353 10.2177Z" fill="#CA8504"></path>
+
+</svg></span></span><span class="volumeup-recommended-widget__opt-out-text">Don’t show it again</span></label><button class="volumeup-recommended-widget__close" type="button" aria-label="Close recommended volume hint"><span class="volumeup-recommended-widget__close-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M21 4.81286L19.1871 3L12 10.1871L4.81286 3L3 4.81286L10.1871 12L3 19.1871L4.81286 21L12 13.8129L19.1871 21L21 19.1871L13.8129 12L21 4.81286Z" fill="#61656C"></path>
+
+</svg></span></button></div><img class="volumeup-recommended-widget__caret" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/recommended-widget-caret.svg" aria-hidden="true"></section><section class="volumeup-recommended-widget" aria-label="Recommended volume" aria-hidden="true" style="display: none !important;"><div class="volumeup-recommended-widget__panel"><div class="volumeup-recommended-widget__settings"><p class="volumeup-recommended-widget__title">Suggested Volume: 180%</p><div class="volumeup-recommended-widget__copy"><p class="volumeup-recommended-widget__statistic">21% of users increase the volume on this site.</p><div class="volumeup-recommended-widget__instruction"><p class="volumeup-recommended-widget__instruction-text">Click the extension icon</p><span class="volumeup-recommended-widget__logo"><img class="volumeup-recommended-widget__logo-image" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/icon_128.png" aria-hidden="true"></span><p class="volumeup-recommended-widget__instruction-text">to adjust volume.</p></div></div></div><label class="volumeup-recommended-widget__opt-out"><input class="volumeup-recommended-widget__native-checkbox" type="checkbox" aria-label="Do not show it again"><span class="volumeup-recommended-widget__checkbox"><span class="volumeup-recommended-widget__checkbox-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M5.81353 10.2177L2.96873 7.37294L2 8.33485L5.81353 12.1484L14 3.96191L13.0381 3L5.81353 10.2177Z" fill="#CA8504"></path>
+
+</svg></span></span><span class="volumeup-recommended-widget__opt-out-text">Don’t show it again</span></label><button class="volumeup-recommended-widget__close" type="button" aria-label="Close recommended volume hint"><span class="volumeup-recommended-widget__close-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M21 4.81286L19.1871 3L12 10.1871L4.81286 3L3 4.81286L10.1871 12L3 19.1871L4.81286 21L12 13.8129L19.1871 21L21 19.1871L13.8129 12L21 4.81286Z" fill="#61656C"></path>
+
+</svg></span></button></div><img class="volumeup-recommended-widget__caret" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/recommended-widget-caret.svg" aria-hidden="true"></section><section class="volumeup-recommended-widget" aria-label="Recommended volume" aria-hidden="true" style="display: none !important;"><div class="volumeup-recommended-widget__panel"><div class="volumeup-recommended-widget__settings"><p class="volumeup-recommended-widget__title">Suggested Volume: 200%</p><div class="volumeup-recommended-widget__copy"><p class="volumeup-recommended-widget__statistic">34% of users increase the volume on this site.</p><div class="volumeup-recommended-widget__instruction"><p class="volumeup-recommended-widget__instruction-text">Click the extension icon</p><span class="volumeup-recommended-widget__logo"><img class="volumeup-recommended-widget__logo-image" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/icon_128.png" aria-hidden="true"></span><p class="volumeup-recommended-widget__instruction-text">to adjust volume.</p></div></div></div><label class="volumeup-recommended-widget__opt-out"><input class="volumeup-recommended-widget__native-checkbox" type="checkbox" aria-label="Do not show it again"><span class="volumeup-recommended-widget__checkbox"><span class="volumeup-recommended-widget__checkbox-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M5.81353 10.2177L2.96873 7.37294L2 8.33485L5.81353 12.1484L14 3.96191L13.0381 3L5.81353 10.2177Z" fill="#CA8504"></path>
+
+</svg></span></span><span class="volumeup-recommended-widget__opt-out-text">Don’t show it again</span></label><button class="volumeup-recommended-widget__close" type="button" aria-label="Close recommended volume hint"><span class="volumeup-recommended-widget__close-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M21 4.81286L19.1871 3L12 10.1871L4.81286 3L3 4.81286L10.1871 12L3 19.1871L4.81286 21L12 13.8129L19.1871 21L21 19.1871L13.8129 12L21 4.81286Z" fill="#61656C"></path>
+
+</svg></span></button></div><img class="volumeup-recommended-widget__caret" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/recommended-widget-caret.svg" aria-hidden="true"></section><section class="volumeup-recommended-widget" aria-label="Recommended volume" aria-hidden="true" style="display: none !important;"><div class="volumeup-recommended-widget__panel"><div class="volumeup-recommended-widget__settings"><p class="volumeup-recommended-widget__title">Suggested Volume: 250%</p><div class="volumeup-recommended-widget__copy"><p class="volumeup-recommended-widget__statistic">46% of users increase the volume on this site.</p><div class="volumeup-recommended-widget__instruction"><p class="volumeup-recommended-widget__instruction-text">Click the extension icon</p><span class="volumeup-recommended-widget__logo"><img class="volumeup-recommended-widget__logo-image" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/icon_128.png" aria-hidden="true"></span><p class="volumeup-recommended-widget__instruction-text">to adjust volume.</p></div></div></div><label class="volumeup-recommended-widget__opt-out"><input class="volumeup-recommended-widget__native-checkbox" type="checkbox" aria-label="Do not show it again"><span class="volumeup-recommended-widget__checkbox"><span class="volumeup-recommended-widget__checkbox-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M5.81353 10.2177L2.96873 7.37294L2 8.33485L5.81353 12.1484L14 3.96191L13.0381 3L5.81353 10.2177Z" fill="#CA8504"></path>
+
+</svg></span></span><span class="volumeup-recommended-widget__opt-out-text">Don’t show it again</span></label><button class="volumeup-recommended-widget__close" type="button" aria-label="Close recommended volume hint"><span class="volumeup-recommended-widget__close-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<path d="M21 4.81286L19.1871 3L12 10.1871L4.81286 3L3 4.81286L10.1871 12L3 19.1871L4.81286 21L12 13.8129L19.1871 21L21 19.1871L13.8129 12L21 4.81286Z" fill="#61656C"></path>
+
+</svg></span></button></div><img class="volumeup-recommended-widget__caret" alt="" src="chrome-extension://paaecifoimmahgiekofbfnadcahlihgk/icons/recommended-widget-caret.svg" aria-hidden="true"></section></div></template></div></html>
