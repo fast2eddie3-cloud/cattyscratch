@@ -1,0 +1,15 @@
+//a cname file can be copied to YOUR MOD
+upload("index.html")
+.blocklyBlocks{
+scratch.mit.edu/editor/,blocks
+<cname.code/>  
+  }
+upload("jr.html")
+.blocklyBlocks{
+.appDextop/Scratch JR
+<cname.code/>
+  }
+<cname.code/>
+<website.css?>
+  <cattymod/script>
+  <cattymod.app/>
